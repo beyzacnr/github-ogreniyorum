@@ -8,3 +8,5 @@ Bu benim ilk GitHub projem.
 -Commit ve Branch işlemleri
 # Hedefim
 Git ve GitHub kullanarak projelerimi yönetmeyi ve ekip çalışmalarına katkıda bulunmayı öğrenmek.
+# Yeni Geliştirmeler
+Bu bölüm readme-gelistirme branch'inde eklendi.
